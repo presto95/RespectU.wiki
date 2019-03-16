@@ -20,7 +20,8 @@
 ### 클라이언트
   - `Song` / `Mission` / `Trophy` 뷰컨트롤러 쪽 신경쓰기
   - 색상 에셋에 정의하고 `UIColor+`에도 정의하기
-  - `SongCell`, `Gradient Extension`에 새로운 시리즈를 빠뜨리지 않았는지 신경쓰기
+  - `CellColorizable` 프로토콜에 새로운 시리즈에 대한 로직 추가하기
+  - `Gradient Extension`에 새로운 시리즈에 대한 로직 추가하기
   - 새로운 모드나 키가 나왔을 때 관련 로직 신경쓰기
 
 ### 서버
